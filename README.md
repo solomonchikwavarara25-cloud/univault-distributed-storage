@@ -40,7 +40,7 @@ The group will:
 |---|---|---|
 | 1 | Solomon Chikwavarara | n02648532w |
 | 2 | Sheunopa T Chitauro | n02645487g |
-| 3 | [Member 3] | [Student Number] |
+| 3 | Shalom Chihwenga | n02649597s |
 | 4 | [Member 4] | [Student Number] |
 | 5 | [Member 5] | [Student Number] |
 | 6 | [Member 6] | [Student Number] |
